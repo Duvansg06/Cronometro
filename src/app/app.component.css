@@ -1,0 +1,44 @@
+.container {
+  text-align: center;
+  margin-top: 40px;
+  font-family: Arial, sans-serif;
+  background-color: black;
+  padding: 20px;
+  border: 3px solid rgba(94, 94, 231, 0.477);
+  color: gainsboro;
+}
+
+.cronometro-box {
+  border: 3px solid rgba(94, 94, 231, 0.477);
+  display: inline-block;
+  padding: 20px 40px;
+  margin-top: 10px;
+}
+
+.tiempo {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.botones {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+button {
+  padding: 8px 25px;
+  background-color: transparent;
+  border: 2px solid rgba(94, 94, 231, 0.477);
+  border-radius: 15px;
+  color: gainsboro;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color:  rgba(94, 94, 231, 0.477);
+  color: white;
+}
+
